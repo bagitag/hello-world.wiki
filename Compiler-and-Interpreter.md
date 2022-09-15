@@ -1,0 +1,20 @@
+Java seeks to find a compromise between a purely compiled language (with no portability, like C) and a purely interpreted language (that is significantly slower, like PHP).
+
+***
+
+**Compiler** is a program that reads the entire source written in a high-level language and converts it into the machine or low-level language. It can report error. 
+
+**Interpreter** is designed to translate single instruction line-by-line at runtime and execute them immediately. So it is overall slower than the compiler that takes the whole program at one go, but it is memory efficient.
+
+**JIT**: Interpreting the bytecode into native machine code affects the speed of execution. Just-In-Time compiler does this at runtime for better performance with some optimizations. C1 (Client-side) / C2 (Server-side)
+
+**AOT**: Ahead-Of-Time compilation, it uses "warming-up period" for improving the startup time of the JVM and the initial performance of programs by creating machine code at compile time. Use jaotc command for compiling.
+
+***
+
+## **Flow**
+
+1. Java compiler (javac) compiles the code and converts into byte code (.class) at compilation time.
+2. JVM interprets the byte code and converts into machine level code at runtime, so that it can run on any machine based on its instruction set. The problem is it does not perform any kind of optimization.
+3. C1: when interpreter interprets the byte code it uses counter for the same byte code and when the counter reaches the threshold then JIT compiler compiles the codes and save in code cache.
+4. C2: after JVM runs for some time, its start collecting statistics in the background how the code is being executed called code profiling. It creates control flow graphs (code paths) and tries to perform optimizations on the hottest code paths.
