@@ -1,3 +1,3 @@
 ## Table of contents
 
-* Java
+* [JAVA](https://github.com/bagitag/hello-world/wiki/JAVA)
