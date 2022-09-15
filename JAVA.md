@@ -1,4 +1,4 @@
-[Compiler-and-Interpreter](/Compiler-and-Interpreter)
+[Compiler-and-Interpreter](/bagitag/hello-world/wiki/Compiler-and-Interpreter)
 
 
 ***
