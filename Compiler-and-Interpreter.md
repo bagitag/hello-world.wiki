@@ -18,3 +18,9 @@ Java seeks to find a compromise between a purely compiled language (with no port
 2. JVM interprets the byte code and converts into machine level code at runtime, so that it can run on any machine based on its instruction set. The problem is it does not perform any kind of optimization.
 3. C1: when interpreter interprets the byte code it uses counter for the same byte code and when the counter reaches the threshold then JIT compiler compiles the codes and save in code cache.
 4. C2: after JVM runs for some time, its start collecting statistics in the background how the code is being executed called code profiling. It creates control flow graphs (code paths) and tries to perform optimizations on the hottest code paths.
+
+## GraalVM
+
+JIT replaced with Graal Compiler.
+
+The executable includes the application, the libraries, the JDK and does not run on the Java VM, but includes necessary components like memory management and thread scheduling from a different virtual machine, called "Substrate VM". Substrate VM is the name for the runtime components (like the deoptimizer, garbage collector, thread scheduling etc.). The resulting program has faster startup time and lower runtime memory overhead compared to a Java VM.
