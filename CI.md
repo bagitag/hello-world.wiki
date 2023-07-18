@@ -1,2 +1,4 @@
 ## What is a CI tool?
 CI stands for **Continuous Integration**. A CI tool is a platform that automates the process of building, testing, and publishing software. They integrate with your version control system so can fetch the latest changes from your repository.
+Most CI tools consist of a **central server** (often known as a build server) and one or more **build agents** (or runners) that run on separate machines. The build server provides a UI for configuring your build and test pipelines, stores the details of each job, and initiates each pipeline run.
+The build, test, and other tasks are distributed to the build agents by the build server. If multiple build agents are available, multiple pipelines can run at the same time, and tasks from the same pipeline can be run in parallel.
