@@ -1,1 +1,2 @@
-A CI tool is a platform that automates the process of building, testing, and publishing your software. CI tools integrate with your version control system so they can fetch the latest changes from your repository.
+## What is a CI tool?
+CI stands for **Continuous Integration**. A CI tool is a platform that automates the process of building, testing, and publishing software. They integrate with your version control system so can fetch the latest changes from your repository.
