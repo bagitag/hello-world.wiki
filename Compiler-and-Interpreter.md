@@ -6,7 +6,7 @@ Java seeks to find a compromise between a purely compiled language (with no port
 
 **Interpreter** is designed to translate single instruction line-by-line at runtime and execute them immediately. So it is overall slower than the compiler that takes the whole program at one go, but it is memory efficient.
 
-**JIT**: Interpreting the bytecode into native machine code affects the speed of execution. Just-In-Time compiler does this at runtime for better performance with some optimizations. C1 (Client-side) / C2 (Server-side)
+**JIT**: Just-In-Time compiler is a dynamic compilation, it improves performance by translating chunks of Java bytecode into optimized native code. It does this in the background while the application is running for better performance with some optimizations, C1 (Client-side) / C2 (Server-side).
 
 **AOT**: Ahead-Of-Time compilation, it uses "warming-up period" for improving the startup time of the JVM and the initial performance of programs by creating machine code at compile time. Use jaotc command for compiling.
 
