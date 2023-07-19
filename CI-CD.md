@@ -7,10 +7,17 @@
 
 
 ## Advantages
+* Velocity:
+  1. Automating manual tasks frees developers up to focus on higher level testing activities.
+  2. Shorter review time: sharing code frequently with the team ensures everyone is building on the same foundation, and results in faster code reviews.
+  3. It can speed up software release cycle without compromising quality.
+  4. Shorter time to market: helps keep up with the competition and test your innovations with users early and often.
+* Better code quality:
+  1. Automated steps: code analysis and tests help to improve quality.
+  2. Faster bug fixes: committing changes regularly means small number of code changes, making it much easier to identify the cause of an issue.
+  3. Metrics: build times, test coverage, defect rates helps you identify areas that might need attention.
+* Collaboration and communication: DevOps is also about building a collaborative culture, it helps breaking down barriers between teams and encouraging more communication. 
 * Low-risk deployments: teams get rapid feedback on their latest work by merging the code continuously, so they can address any errors that arise early on. 
-* Higher quality: automating manual tasks frees developers up to focus on higher level testing activities. 
-* It can speed up software release cycle without compromising quality.
-* Helps you improve code quality while accelerating delivery.
 
 ## What is a CI tool?
 A CI tool is a platform that automates the process of building, testing, and publishing software. They integrate with your version control system so can fetch the latest changes from your repository.
