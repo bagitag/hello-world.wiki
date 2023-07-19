@@ -15,7 +15,7 @@
 * Better code quality:
   1. Automated steps: code analysis and tests help to improve quality.
   2. Faster bug fixes: committing changes regularly means small number of code changes, making it much easier to identify the cause of an issue.
-  3. Metrics: build times, test coverage, defect rates helps you identify areas that might need attention.
+  3. Metrics and feedbacks: build times, test coverage, defect rates helps you identify areas that might need attention.
 * Collaboration and communication: DevOps is also about building a collaborative culture, it helps breaking down barriers between teams and encouraging more communication. 
 * Low-risk deployments: teams get rapid feedback on their latest work by merging the code continuously, so they can address any errors that arise early on. 
 
