@@ -1,10 +1,9 @@
 
-**CI**: Continuous Integration is the practice of merging all developers' changes to a shared mainline as often as possible after successful build and automated tests.
+**CI**: Continuous Integration is the practice of merging all developers' changes to a shared central repository as often as possible after successful build and automated tests. The goal of CI is to maintain a reliable approach to building and releasing software by promoting collaboration, automation, and short feedback cycles. 
 
 **CD**: Continuous Delivery ensures the code is always in a deployable state and can be quickly released with the help of the automated release process based on a manual trigger.
 
 **CD**: Continuous Deployment is a practice in which changes that passed all tests are released through automated deployments.
-
 
 
 ## Advantages
